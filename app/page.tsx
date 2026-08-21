@@ -87,8 +87,8 @@ const contact = contactResponse.items[0]?.fields as any;
       >
 
         <div className="mx-auto max-w-7xl">
-p
-          <div className="mb-14 text-center">
+
+        <div className="mb-14 text-center">
 
             <p className="text-sm font-semibold uppercase tracking-[0.3em] text-cyan-400">
               What We Do
