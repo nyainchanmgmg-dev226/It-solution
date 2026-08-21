@@ -121,7 +121,7 @@ const contact = contactResponse.items[0]?.fields as any;
                       <img
                         src={`https:${image.fields.file.url}`}
                         alt={item.fields.name}
-                        className="h-56 w-full object-cover transition duration-500 group-hover:scale-105"
+                        className="h-76 w-full object-cover transition duration-500 group-hover:scale-105"
                       />
                     </div>
                   )}
